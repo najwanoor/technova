@@ -1,2 +1,10 @@
-# technova
-SIFIR ATIK &amp; DÖNGÜSEL EKONOMI
+
+## Development
+
+
+## Built with
+
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
